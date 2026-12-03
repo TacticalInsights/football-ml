@@ -4,6 +4,8 @@ The notebooks for the free course **[Machine learning with football](https://tac
 
 The course follows Google's Machine Learning Crash Course. Every idea is shown on real league data instead of house prices. The explanations, interactive boards and quizzes live on the site. This repo holds the code, ready to run.
 
+▶ **Watch the course:** short videos on the ideas and the code are in the [Machine learning with football playlist](https://www.youtube.com/playlist?list=PLHyWSKLMiHn8) on YouTube.
+
 ## How to run
 
 - **In the browser:** press an *Open in Colab* badge below. Nothing to install.

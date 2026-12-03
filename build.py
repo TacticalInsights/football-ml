@@ -11,6 +11,7 @@ import pathlib
 import re
 
 SITE = "https://tactical-insights.com/machine-learning"
+PLAYLIST = "https://www.youtube.com/playlist?list=PLHyWSKLMiHn8"
 LEAGUES = "1 Premier League, 2 LaLiga, 3 Serie A, 4 Bundesliga, 5 Champions League, 6 Ligue 1, 7 Primeira Liga"
 
 
@@ -89,7 +90,8 @@ def main():
         cells = [cell("markdown",
                       f"# {n}. {title}\n\n{colab(args.repo, path)}\n\n"
                       f"The explanation, the interactive board and the tasks for these scripts are on the course page: "
-                      f"**[{title}: programming exercise]({page})**.\n\n"
+                      f"**[{title}: programming exercise]({page})**. "
+                      f"Short videos on the ideas: [YouTube playlist]({PLAYLIST}).\n\n"
                       f"Every script downloads live data from the Tactical Insights API, so your numbers will differ from "
                       f"the example output on the site. Change `LEAGUE` to try another league: {LEAGUES}.")]
         for head, code in zip(heads, codes):
