@@ -2,7 +2,7 @@
 
 Learn machine learning with real football (soccer) data. These are the 12 Python notebooks for the free course **[Machine learning with football](https://tactical-insights.com/machine-learning)** on Tactical Insights. Each one runs in Google Colab with no installs.
 
-The course follows Google's Machine Learning Crash Course, but every idea is shown on this season's Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Primeira Liga and Champions League data instead of house prices. You predict match results with linear and logistic regression, then work up to classification, overfitting, neural networks, embeddings, language models and fairness. The explanations, interactive boards and quizzes live on the site. This repo holds the code, ready to run.
+The course follows Google's Machine Learning Crash Course, but every idea is shown on this season's Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Primeira Liga and Champions League data instead of house prices. You start with linear regression on the league table and logistic regression on match results, then work up to classification, overfitting, neural networks, embeddings, language models and fairness. The explanations, interactive boards and quizzes live on the site. This repo holds the code, ready to run.
 
 ▶ **Watch the course:** short videos on the ideas and the code are in the [Machine learning with football playlist](https://www.youtube.com/playlist?list=PLHyWSKLMiHn8) on YouTube.
 
