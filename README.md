@@ -12,7 +12,7 @@ The course follows Google's Machine Learning Crash Course. Every idea is shown o
 - **On your machine:** you need Python 3 and nothing else. Every script uses only the standard library.
 
 ```
-git clone https://github.com/Raglet/football-ml.git
+git clone https://github.com/TacticalInsights/football-ml.git
 cd football-ml
 jupyter notebook notebooks
 ```
@@ -23,18 +23,18 @@ Each script downloads live data (tables, results, player stats) from the [Tactic
 
 | # | Chapter | Code | Run |
 |---|---------|------|-----|
-| 2 | [Linear regression](https://tactical-insights.com/machine-learning/linear-regression) | [notebook](notebooks/02-linear-regression.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/02-linear-regression.ipynb) |
-| 3 | [Logistic regression](https://tactical-insights.com/machine-learning/logistic-regression) | [notebook](notebooks/03-logistic-regression.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/03-logistic-regression.ipynb) |
-| 4 | [Classification](https://tactical-insights.com/machine-learning/classification) | [notebook](notebooks/04-classification.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/04-classification.ipynb) |
-| 5 | [Working with numerical data](https://tactical-insights.com/machine-learning/numerical-data) | [notebook](notebooks/05-numerical-data.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/05-numerical-data.ipynb) |
-| 6 | [Working with categorical data](https://tactical-insights.com/machine-learning/categorical-data) | [notebook](notebooks/06-categorical-data.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/06-categorical-data.ipynb) |
-| 7 | [Datasets, generalization and overfitting](https://tactical-insights.com/machine-learning/overfitting) | [notebook](notebooks/07-overfitting.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/07-overfitting.ipynb) |
-| 8 | [Neural networks](https://tactical-insights.com/machine-learning/neural-networks) | [notebook](notebooks/08-neural-networks.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/08-neural-networks.ipynb) |
-| 9 | [Embeddings](https://tactical-insights.com/machine-learning/embeddings) | [notebook](notebooks/09-embeddings.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/09-embeddings.ipynb) |
-| 10 | [Introduction to large language models](https://tactical-insights.com/machine-learning/llm) | [notebook](notebooks/10-llm.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/10-llm.ipynb) |
-| 11 | [Production ML systems](https://tactical-insights.com/machine-learning/production-ml-systems) | [notebook](notebooks/11-production-ml-systems.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/11-production-ml-systems.ipynb) |
-| 12 | [AutoML](https://tactical-insights.com/machine-learning/automl) | [notebook](notebooks/12-automl.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/12-automl.ipynb) |
-| 13 | [Fairness](https://tactical-insights.com/machine-learning/fairness) | [notebook](notebooks/13-fairness.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Raglet/football-ml/blob/main/notebooks/13-fairness.ipynb) |
+| 2 | [Linear regression](https://tactical-insights.com/machine-learning/linear-regression) | [notebook](notebooks/02-linear-regression.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/02-linear-regression.ipynb) |
+| 3 | [Logistic regression](https://tactical-insights.com/machine-learning/logistic-regression) | [notebook](notebooks/03-logistic-regression.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/03-logistic-regression.ipynb) |
+| 4 | [Classification](https://tactical-insights.com/machine-learning/classification) | [notebook](notebooks/04-classification.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/04-classification.ipynb) |
+| 5 | [Working with numerical data](https://tactical-insights.com/machine-learning/numerical-data) | [notebook](notebooks/05-numerical-data.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/05-numerical-data.ipynb) |
+| 6 | [Working with categorical data](https://tactical-insights.com/machine-learning/categorical-data) | [notebook](notebooks/06-categorical-data.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/06-categorical-data.ipynb) |
+| 7 | [Datasets, generalization and overfitting](https://tactical-insights.com/machine-learning/overfitting) | [notebook](notebooks/07-overfitting.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/07-overfitting.ipynb) |
+| 8 | [Neural networks](https://tactical-insights.com/machine-learning/neural-networks) | [notebook](notebooks/08-neural-networks.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/08-neural-networks.ipynb) |
+| 9 | [Embeddings](https://tactical-insights.com/machine-learning/embeddings) | [notebook](notebooks/09-embeddings.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/09-embeddings.ipynb) |
+| 10 | [Introduction to large language models](https://tactical-insights.com/machine-learning/llm) | [notebook](notebooks/10-llm.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/10-llm.ipynb) |
+| 11 | [Production ML systems](https://tactical-insights.com/machine-learning/production-ml-systems) | [notebook](notebooks/11-production-ml-systems.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/11-production-ml-systems.ipynb) |
+| 12 | [AutoML](https://tactical-insights.com/machine-learning/automl) | [notebook](notebooks/12-automl.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/12-automl.ipynb) |
+| 13 | [Fairness](https://tactical-insights.com/machine-learning/fairness) | [notebook](notebooks/13-fairness.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TacticalInsights/football-ml/blob/main/notebooks/13-fairness.ipynb) |
 
 Chapter 1, the introduction, has no code. Start with [the course page](https://tactical-insights.com/machine-learning/intro-to-ml).
 
@@ -43,5 +43,5 @@ Chapter 1, the introduction, has no code. Start with [the course page](https://t
 The notebooks are generated from the scripts on the site, so the two never drift apart:
 
 ```
-python build.py --site path/to/frontend/src/app --repo Raglet/football-ml
+python build.py --site path/to/frontend/src/app --repo TacticalInsights/football-ml
 ```
